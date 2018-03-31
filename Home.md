@@ -1,5 +1,5 @@
-# What is Amber Base?
-Amber Base is the "back-end" for **amber**, where all the calculation, deconstruction and compilation of code happens. See this as the structure for **amber**.
+# What is amber Base?
+amber Base is the "back-end" for **amber**, where all the calculation, deconstruction and compilation of code happens. See this as the structure for **amber**.
 
 # Common Glossary
 
