@@ -1,27 +1,20 @@
 # Naming Conventions
 
-### 📄 **cOM_XXXXX:**
-Class of osu!mania object XXXXX
-
-### 📄 **HO:** Hit Object(s)
+### 📄 **ho:** Hit Object(s)
 
 `192,192,2909,1,0,0:0:0:0:`
 
-### 📄 **EHO:** Editor Hit Object(s)
+### 📄 **eho:** Editor Hit Object(s)
 
 `00:00:015 (15|0,15|2,242|3,324|0,324|1) - `
 
-### 📄 **TP:** Timing Point(s)
+### 📄 **tp:** Timing Point(s)
 
 `207400,-82.6789,4,3,0,20,0,0`
 
-### 📄 **BreakP:** Break Period(s)
-
-`2,170332,174891`
-
 ---
 
-### 💡  **Value:**
+### 💡  **Value/Column:**
 
 Value usually represents the actual value of the parameter.
 This applies to columns of HitObjects and real values of TimingPoints.
